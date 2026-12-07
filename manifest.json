@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-25T21:41:43.787Z",
+  "generatedAt": "2026-12-07T08:09:59.720Z",
   "skills": [
     {
       "key": "blog-agent",
@@ -508,8 +508,8 @@
     {
       "key": "context-blog",
       "path": "mcp/context-blog.json",
-      "sha256": "8e5d1a032d813f881449d771408365306a76c515c792c66aa7c4503f884267fa",
-      "bytes": 238918,
+      "sha256": "54798eb1c066684a01bb97304bb8a9ccfd4ce1119a92ab36741226944c2baa01",
+      "bytes": 239144,
       "server": {
         "name": "Context Sites",
         "endpoint": "https://sites.onecontext.me/api/mcp",

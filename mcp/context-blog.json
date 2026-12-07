@@ -17,11 +17,11 @@
     },
     "contractVersion": "blog-1.3.0",
     "startingPrompt": "Call the Context Sites tool `setup` with workflow 'blog' and follow its nextAction.",
-    "generatedAt": "2026-11-25T21:03:35.593Z",
-    "publishedAt": "2026-11-25T21:03:35.593Z",
+    "generatedAt": "2026-12-06T20:37:52.667Z",
+    "publishedAt": "2026-12-06T20:37:52.667Z",
     "sourceRepo": "asaubhagya/context-blog",
     "sourcePath": "lib/mcp/server.ts",
-    "sourceCommit": "6c36ca7",
+    "sourceCommit": "debb3f1",
     "docsUrl": "https://agents.onecontext.me/extensions/context-sites/tools/context-blog"
   },
   "connect": {
@@ -3433,7 +3433,7 @@
         {
           "name": "article_upsert",
           "title": "Upsert article",
-          "description": "Create or update an article draft. Same body as content_lint / preview_render. Runs the playbook lint: severity-error findings REJECT the call (invalid_argument, details.warnings) unless dry_run; warnings are always returned. Unique per (tenant, locale, slug); pass id to update (status is kept). translation_group ties locale variants together (the default-locale row is the master used for the localisation check). context_issue_id is the Context issue's uuid. Returns { id, status, warnings[], preview_url, url }.",
+          "description": "Create or update an article draft. Same body as content_lint / preview_render. Runs the playbook lint: severity-error findings REJECT the call (invalid_argument, details.warnings) unless dry_run; warnings are always returned. Updating a stored article (id, or an existing tenant/locale/slug) rejects only on errors new vs the stored version: per error code, up to the stored count is returned as severity warn with pre_existing: true, the rest reject. Unique per (tenant, locale, slug); pass id to update (status is kept). translation_group ties locale variants together (the default-locale row is the master used for the localisation check). context_issue_id is the Context issue's uuid. Returns { id, status, warnings[], preview_url, url }.",
           "readOnly": false,
           "destructive": false,
           "idempotent": false,
